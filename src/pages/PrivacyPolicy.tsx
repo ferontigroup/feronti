@@ -1,3 +1,4 @@
+import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
 import logoBranca from '@/assets/logo-branca.svg';
@@ -5,6 +6,12 @@ import logoBranca from '@/assets/logo-branca.svg';
 const PrivacyPolicy = () => {
   return (
     <div className="min-h-screen section-gradient-dark">
+      <Helmet>
+        <title>Política de Privacidade | Feronti</title>
+        <meta name="description" content="Leia a Política de Privacidade da Feronti e saiba como tratamos seus dados pessoais." />
+        <link rel="canonical" href="https://feronti.com.br/politica-privacidade" />
+        <meta name="robots" content="noindex, follow" />
+      </Helmet>
       <div className="container px-6 py-16">
         <div className="max-w-3xl mx-auto">
           {/* Header */}

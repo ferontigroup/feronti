@@ -1,3 +1,4 @@
+import { Helmet } from 'react-helmet-async';
 import { useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
@@ -85,6 +86,13 @@ const Contact = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>Fale com a Feronti | Contato</title>
+        <meta name="description" content="Entre em contato com a equipe Feronti. Atendemos marcas e agências com foco em Retail Media e performance digital no Brasil." />
+        <link rel="canonical" href="https://feronti.com.br/contato" />
+        <meta property="og:title" content="Fale com a Feronti | Contato" />
+        <meta property="og:url" content="https://feronti.com.br/contato" />
+      </Helmet>
       <Header />
 
       <main className="pt-24 pb-20">
