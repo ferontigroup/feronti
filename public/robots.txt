@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /api/
+
 Sitemap: https://feronti.com.br/sitemap.xml

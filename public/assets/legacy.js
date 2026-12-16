@@ -1,0 +1,1 @@
+(function(){const paths={"inicio": "/", "retail-media": "/media-commerce", "digital-experience": "/digital-experience", "sobre": "/sobre", "contato": "/contato", "privacidade": "/privacidade", "termos-de-uso": "/termos-de-uso", "404": "/404"};const h=location.hash.slice(1);if(Object.hasOwn(paths,h)&&paths[h]!==location.pathname)location.replace(paths[h]+location.search);})();
