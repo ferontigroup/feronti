@@ -1,0 +1,20 @@
+{
+  "name": "levtop-v3-premium-geospatial",
+  "version": "3.0.0",
+  "description": "",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node tools/serve.mjs",
+    "audit": "node tools/audit.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "axe-core": "^4.14.1",
+    "esbuild": "^0.28.2",
+    "lighthouse": "^13.9.1",
+    "sharp": "^0.35.6",
+    "three": "^0.188.0"
+  },
+  "private": true,
+  "type": "module"
+}

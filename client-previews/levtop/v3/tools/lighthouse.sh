@@ -1,0 +1,5 @@
+#!/bin/sh
+# Uso: sh tools/lighthouse.sh [base] ; grava em auditoria/
+B=${1:-http://localhost:4173}; export CHROME_PATH=${CHROME_PATH:-/opt/pw-browsers/chromium}; mkdir -p auditoria
+run() { npx lighthouse "$B$2" --quiet --chrome-flags="--headless --no-sandbox" --output=html --output=json --output-path="auditoria/lighthouse-$1" $3 >/dev/null 2>&1; node -e "const r=JSON.parse(require('fs').readFileSync('auditoria/lighthouse-$1.report.json'));const a=r.audits;console.log('$1',Object.values(r.categories).map(c=>c.id+' '+Math.round(c.score*100)).join(', '),'LCP',a['largest-contentful-paint'].displayValue,'CLS',a['cumulative-layout-shift'].displayValue,'TBT',a['total-blocking-time'].displayValue,'peso',a['total-byte-weight'].displayValue,Object.values(a).filter(x=>x.score!==null&&x.score<.9&&x.scoreDisplayMode!=='informative').map(x=>x.id).join(' '))"; }
+run home-mobile / & wait; run home-desktop / --preset=desktop; run servico-mobile /solucoes/batimetria/; run tecnologia-mobile /tecnologia/; run tecnologia-desktop /tecnologia/ --preset=desktop

@@ -1,0 +1,4 @@
+# Demonstração comercial, sem indexação.
+# O rastreamento fica liberado para que a diretiva noindex (meta e X-Robots-Tag) possa ser lida.
+User-agent: *
+Allow: /
