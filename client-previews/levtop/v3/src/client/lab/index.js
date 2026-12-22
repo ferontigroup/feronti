@@ -1,5 +1,5 @@
 import { W, H, MARKS, PLATFORM, grid, elevation, slopePct, segment, area, perimeter, selfIntersects, earthwork } from '../../lib/terrain.mjs';
-import { RELIEF, SLOPE, SLOPE_MAX, CUT, FILL, css } from './style.js';
+import { RELIEF, SLOPE, SLOPE_MAX, CUT, FILL, css, warmOrtho } from './style.js';
 import { createView2D } from './view2d.js';
 import { nf, reduced, tween } from '../util.js';
 
@@ -99,6 +99,7 @@ export async function mount(root) {
     const b = $('[data-act="mode"]'); b.setAttribute('aria-pressed', view.kind === '2d'); b.hidden = $('[data-act="replay"]').hidden = !webgl();
   };
   await use(webgl() && !weak() ? '3d' : '2d');
+  setTimeout(warmOrtho, 1500);
   render();
 
   root.querySelectorAll('input[name="tool"]').forEach((i) => i.addEventListener('change', () => { saved[st.tool] = st.points; st.tool = i.value; st.points = saved[st.tool]; st.auto = st.tool === 'area'; if (st.tool === 'volume' && ['cloud', 'mesh'].includes(st.surface)) { st.surface = 'relief'; $('input[value="relief"]').checked = true; } $('[data-surface]').disabled = false; step.textContent = ''; render(true); }));
@@ -106,9 +107,16 @@ export async function mount(root) {
   $('[data-contours]').addEventListener('change', (e) => { st.contours = e.target.checked; render(); });
   root.querySelectorAll('[data-mark]').forEach((b) => b.addEventListener('click', () => pick(mark(b.dataset.mark))));
   const lv = $('#cota'); lv.addEventListener('input', () => { st.level = +lv.value; render(); });
+  let swapping = false;
   root.addEventListener('click', async (e) => {
     const a = e.target.closest('[data-act]')?.dataset.act; if (!a) return;
-    if (a === 'mode') { await use(view.kind === '3d' ? '2d' : '3d'); render(); } else if (a === 'replay') start();
+    if (a === 'mode') {
+      if (swapping) return;
+      // Responde ao toque antes do trabalho pesado de montar a outra vista.
+      swapping = true; const to = view.kind === '3d' ? '2d' : '3d'; $('[data-act="mode"]').setAttribute('aria-pressed', to === '2d');
+      await new Promise((r) => requestAnimationFrame(() => setTimeout(r)));
+      await use(to); swapping = false; render();
+    } else if (a === 'replay') start();
     else if (a === 'undo') { st.auto = false; st.points = st.points.slice(0, -1); render(); } else if (a === 'clear') { st.auto = false; st.points = []; render(); }
     else if (a === 'balance') { const from = st.level, to = Math.round(natural * 100) / 100; tween(700, (t) => { st.level = from + (to - from) * t; lv.value = st.level; render(); }); } else view.act(a);
   });

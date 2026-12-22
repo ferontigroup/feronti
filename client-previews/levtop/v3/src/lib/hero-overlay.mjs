@@ -25,10 +25,10 @@ export const heroOverlay = () => {
   lower.slice(1, -1).forEach(([x, y], i) => { s += L(`M${x - 3} ${y - 15}L${x + 3} ${y + 15}`, (1.7 + i * 0.1).toFixed(2)); });
   s += '</g>';
   // visadas a partir da antena
-  s += L('M1120 94L560 368', 2.0, 'sg') + L('M1120 94L816 575', 2.2, 'sg') + `<g class="low">${L('M1120 94L716 678', 2.4, 'sg')}</g>`;
+  s += L('M1120 94L560 400', 2.0, 'sg') + L('M1120 94L816 575', 2.2, 'sg') + `<g class="low">${L('M1120 94L716 678', 2.4, 'sg')}</g>`;
   // desnível entre a crista e o eixo, distância entre dois pontos do eixo inferior
-  s += `<g class="low">${L('M560 368V633', 2.7, 'dm')}${L('M552 368h16M552 633h16', 2.8, 'dm')}${node(560, 633, 2.6, 'P3', 14, 24)}</g>`;
-  s += node(560, 368, 2.2, 'P1', 16, 20) + node(816, 575, 2.4, 'P2', 16, 6);
+  s += `<g class="low">${L('M560 400V633', 2.7, 'dm')}${L('M552 400h16M552 633h16', 2.8, 'dm')}${node(560, 633, 2.6, 'P3', 14, 24)}</g>`;
+  s += node(560, 400, 2.2, 'P1', 16, 20) + node(816, 575, 2.4, 'P2', 16, 6);
   s += `<g class="low">${L('M711 646L974 610M709 638l5 16M972 602l5 16', 2.9, 'dm')}${node(716, 678, 2.6, 'P4', -36, 6)}${node(980, 642, 2.8, 'P5', 14, 24)}<g class="n" style="--d:3.1s"><text x="842" y="620" text-anchor="middle" transform="rotate(-7.8 842 620)">distância</text></g></g>`;
   s += '<g class="n low" style="--d:3.1s"><text x="546" y="478" text-anchor="end">desnível</text></g>';
   // haste do receptor

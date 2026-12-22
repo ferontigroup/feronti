@@ -28,13 +28,12 @@ const hash = (x, y) => { const s = Math.sin(x * 127.1 + y * 311.7) * 43758.5453;
 const noise = (x, y) => { const i = Math.floor(x), j = Math.floor(y), u = x - i, v = y - j, a = u * u * (3 - 2 * u), b = v * v * (3 - 2 * v); return (hash(i, j) * (1 - a) + hash(i + 1, j) * a) * (1 - b) + (hash(i, j + 1) * (1 - a) + hash(i + 1, j + 1) * a) * b; };
 export const roadY = (x) => 120 + 20 * Math.sin(x / 58 + 1.9) + x * 0.05;
 
-let orthoCache;
+let orthoCache, painter;
 /** Ortofoto sintética: vegetação junto ao talvegue, solo exposto, via e curso d'água. */
-export function ortho() {
-  if (orthoCache) return orthoCache;
+function* paint() {
   const k = 3, w = W * k, h = H * k, cv = document.createElement('canvas'); cv.width = w; cv.height = h;
   const ctx = cv.getContext('2d'), im = ctx.createImageData(w, h);
-  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) {
+  for (let j = 0; j < h; j++, j % 12 || (yield)) for (let i = 0; i < w; i++) {
     const x = i / k, y = H - j / k, n = noise(x / 22, y / 22) * 0.6 + noise(x / 7, y / 7) * 0.3 + noise(x / 1.4, y / 1.4) * 0.1, f = 0.86 + noise(x / 0.7, y / 0.7) * 0.24;
     const d = Math.abs(y - talweg(x)), r = Math.abs(y - roadY(x));
     let c = n > 0.56 ? [150, 118, 88] : n > 0.44 ? [134, 132, 88] : [108, 118, 74];
@@ -42,15 +41,28 @@ export function ortho() {
     if (r < 4) c = [186, 172, 152]; else if (r < 9) c = [158, 106, 78];
     const o = (j * w + i) * 4; im.data[o] = c[0] * f; im.data[o + 1] = c[1] * f; im.data[o + 2] = c[2] * f; im.data[o + 3] = 255;
   }
-  ctx.putImageData(im, 0, 0);
+  ctx.putImageData(im, 0, 0); yield;
   for (let i = 0; i < 2600; i++) {
+    if (i % 200 === 199) yield;
     const x = hash(i, 1) * W, y = hash(i, 2) * H, d = Math.abs(y - talweg(x));
     if (Math.abs(y - roadY(x)) < 12 || d < 5 || hash(i, 3) > Math.exp(-d / 26) + (noise(x / 24, y / 24) > 0.62 ? 0.5 : 0.03)) continue;
     const r = (1.6 + hash(i, 4) * 2.6) * k, px = x * k, py = (H - y) * k;
     ctx.fillStyle = 'rgba(20,24,16,.4)'; ctx.beginPath(); ctx.arc(px + r * 0.45, py + r * 0.45, r, 0, 7); ctx.fill();
     const g = ctx.createRadialGradient(px - r * 0.35, py - r * 0.35, 0, px, py, r); g.addColorStop(0, '#7f8b55'); g.addColorStop(1, '#3c4a2c'); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(px, py, r, 0, 7); ctx.fill();
   }
-  return (orthoCache = cv);
+  orthoCache = cv;
+}
+export function ortho() {
+  painter ??= paint();
+  while (!orthoCache) painter.next();
+  return orthoCache;
+}
+/** Prepara a ortofoto aos poucos, em tempo ocioso, para que a primeira troca não trave a página. */
+export function warmOrtho() {
+  const idle = window.requestIdleCallback ?? ((f) => setTimeout(f, 30));
+  painter ??= paint();
+  const step = () => { if (!orthoCache) { painter.next(); idle(step); } };
+  idle(step);
 }
 
 export const inside = (p, poly) => {
