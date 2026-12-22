@@ -6,7 +6,7 @@ Publicação da proposta comercial GlassHouse, conceito da Feronti Digital Studi
 - Data: 22/12/2026
 - Fonte publicada: `client-previews/glasshouse/v2.1-hostinger/`
 - Base: `client-previews/glasshouse/v2.1/`, preservada sem alterações (idêntica byte a byte ao que estava em https://feronti-glasshouse-concept.vercel.app/)
-- Repositório: `ferontigroup/feronti`, tag `GLASSHOUSE-V2.1-HOSTINGER`, branch `claude/project-thread-nst0rv`. Sem merge na `main`.
+- Repositório: `ferontigroup/feronti`, commit `708dcc7`, branch `claude/project-thread-nst0rv`. Sem merge na `main`. A versão é identificada pelo commit e por este documento; a tag Git não foi criada porque o ambiente recusou o envio de tags (HTTP 403).
 
 ## Hospedagem
 
@@ -79,5 +79,5 @@ Após cada novo deploy do site feronti.com.br, confirmar que a pasta `clientes/`
 
 ## Rollback
 
-- Voltar a esta versão: reenviar o conteúdo de `v2.1-hostinger/` da tag `GLASSHOUSE-V2.1-HOSTINGER`, incluindo o `.htaccess`.
+- Voltar a esta versão: reenviar o conteúdo de `v2.1-hostinger/` do commit `708dcc7`, incluindo o `.htaccess`.
 - Tirar do ar: remover o subdomínio `glasshouse` no hPanel. Nenhum outro site depende dele.
