@@ -179,6 +179,8 @@ export function createView3D(host, { onPick, onHover, onFrame }) {
     const first = !cur, portrait = cam.aspect < 1; renderer.setSize(w, h, false); cam.aspect = w / h;
     // Em telas largas o modelo é deslocado para liberar a coluna de leitura.
     if (w > 1080) cam.setViewOffset(w, h, w * 0.02, 0, w, h); else cam.clearViewOffset();
+    // Largura livre entre as duas colunas; o modelo na posição inicial ocupa cerca de 1,1 vez a altura.
+    cam.zoom = w > 1080 ? Math.min(0.93, (w * 0.9135 - 522) / (h * 1.1)) : 1;
     cam.updateProjectionMatrix(); cm.uniforms.s.value = 1.5 * renderer.getPixelRatio();
     if (first || portrait !== cam.aspect < 1) { goal = home(); cur = { ...goal }; }
     dirty();
