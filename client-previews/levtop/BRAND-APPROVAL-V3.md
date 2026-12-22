@@ -1,0 +1,3 @@
+# LEVTOP — assinatura visual aprovada
+
+Aprovada por Carlos em 22/12/2026. Arquivo obrigatório para V3: LEVTOP-LOGO-APROVADA-V3.png (2172 × 724 px, RGBA). Google Drive Feronti / FERONTI DIGITAL STUDIO / LEVTOP: https://drive.google.com/file/d/1NmiQfZ2JXcvFg0mh7V_q3urERaX8YOjk/view . Substitui todas as propostas gráficas anteriores no briefing V3. Não redesenhar, não adicionar descriptor nem fundo branco. Manter cor da marca e usar vinho profundo na interface. É reconstrução raster aprovada para a demonstração por Carlos, não master vetorial fornecido pelo cliente. Nenhuma publicação do website foi feita nesta etapa.
