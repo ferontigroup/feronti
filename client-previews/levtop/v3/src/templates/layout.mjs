@@ -49,7 +49,7 @@ const footer = (A) => `
     <div><h2>Atendimento</h2><ul>${site.phones.map((p) => `<li><a href="${p.href}">${p.label}</a></li>`).join('')}<li><a href="mailto:${site.email}">${site.email}</a></li></ul></div>
   </div>
   <div class="wrap foot-note">
-    <p><strong>Proposta conceitual desenvolvida pela Feronti Digital Studio.</strong> Este não é o site oficial da Levtop. Fotografias geradas por inteligência artificial, sem relação com obras, equipes ou equipamentos da empresa. Dados do laboratório geoespacial são sintéticos.</p>
+    <p><strong>Proposta conceitual desenvolvida pela Feronti Digital Studio.</strong> Este não é o site oficial da Levtop. Fotografias conceituais, sem relação com obras, equipes ou equipamentos da empresa. Dados do laboratório geoespacial são sintéticos.</p>
     <p><a href="${site.official}" rel="noopener">Site oficial da Levtop</a></p>
   </div>
 </footer>`;

@@ -66,7 +66,7 @@ export const home = (A) => ({
       <p class="acts">${btn('/solucoes/', 'Conheça nossas soluções', 'light')}${link('/projetos/', 'Explore nossa experiência')}</p>
     </div>
   </div>
-  <p class="credit">Imagem conceitual gerada por IA. Medições ilustrativas.</p>
+  <p class="credit">Imagem conceitual. Medições ilustrativas.</p>
 </section>
 
 <section class="intro wrap">
@@ -92,7 +92,7 @@ ${lab(A)}
     <div class="wipe-line" aria-hidden="true"><i></i></div>
     <label class="wipe-ctl"><span>Fotografia</span><input type="range" min="0" max="100" value="100" aria-label="Transição entre fotografia e malha digital"><span>Malha digital</span></label>
   </div>
-  <div class="wrap wipe-txt"><h2 class="d2" id="wipe-t">Do voo à malha.</h2><div><p>Fotografias sobrepostas revelam pontos em comum. Os pontos formam uma nuvem, a nuvem forma uma malha e a malha pode ser medida. Arraste a linha para acompanhar a passagem.</p>${link('/solucoes/mapeamento-aereo-3d/', 'Mapeamento aéreo 3D')}<p class="note">Imagem conceitual gerada por IA, com malha ilustrativa.</p></div></div>
+  <div class="wrap wipe-txt"><h2 class="d2" id="wipe-t">Do voo à malha.</h2><div><p>Fotografias sobrepostas revelam pontos em comum. Os pontos formam uma nuvem, a nuvem forma uma malha e a malha pode ser medida. Arraste a linha para acompanhar a passagem.</p>${link('/solucoes/mapeamento-aereo-3d/', 'Mapeamento aéreo 3D')}<p class="note">Imagem conceitual, com malha ilustrativa.</p></div></div>
 </section>
 
 <section class="seg wrap" aria-labelledby="seg-t">
@@ -123,7 +123,7 @@ export const empresa = (A) => ({
   description: 'Fundada em 1999 em Barra Mansa, RJ, a Levtop atua em engenharia de agrimensura nos segmentos rural, urbano, civil e industrial.',
   body: `
 ${pageHead('Medir bem é o começo de tudo.', 'A Levtop é uma empresa de engenharia de agrimensura fundada em 1999, em Barra Mansa, no estado do Rio de Janeiro.')}
-<figure class="full">${picture(A.img.campo, { alt: 'Profissional com receptor GNSS em ponto elevado, com estrada em construção e montanhas ao fundo' })}<figcaption class="wrap note">Imagem conceitual gerada por IA. Não retrata colaborador ou obra da Levtop.</figcaption></figure>
+<figure class="full">${picture(A.img.campo, { alt: 'Profissional com receptor GNSS em ponto elevado, com estrada em construção e montanhas ao fundo' })}<figcaption class="wrap note">Imagem conceitual. Não retrata colaborador ou obra da Levtop.</figcaption></figure>
 <section class="two wrap"><h2 class="d3">Da medição convencional aos sistemas digitais</h2><div class="prose"><p>A trajetória da empresa acompanha a mudança dos instrumentos de topografia. Investimentos em tecnologia e formação técnica sustentaram a passagem para um processo digital, do campo ao desenho.</p><p>Hoje, a atuação cobre os segmentos rural, urbano, civil e industrial. A empresa informa mais de 5.000 projetos executados e atendimento em todo o Brasil.</p></div></section>
 ${numbers()}
 <section class="struct wrap" aria-labelledby="st-t"><h2 class="d2" id="st-t">Uma estrutura feita para o projeto.</h2>
@@ -164,7 +164,7 @@ export const tecnologia = (A) => ({
   description: 'GNSS geodésico RTK, estações totais Nikon, drone, ecobatímetro e níveis de precisão: os instrumentos da Levtop e o que cada um mede.',
   body: `
 ${pageHead('O instrumento certo para cada medida.', 'Nenhum equipamento resolve tudo. A combinação entre eles é que dá consistência ao levantamento.')}
-<section class="tech wrap"><figure class="tech-p">${picture(A.img.drone, { alt: 'Drone de quatro hélices com câmera em voo contra o céu', sizes: '(max-width: 760px) 100vw, 45vw' })}<figcaption class="note">Imagem conceitual gerada por IA. Não retrata equipamento da Levtop.</figcaption></figure>
+<section class="tech wrap"><figure class="tech-p">${picture(A.img.drone, { alt: 'Drone de quatro hélices com câmera em voo contra o céu', sizes: '(max-width: 760px) 100vw, 45vw' })}<figcaption class="note">Imagem conceitual. Não retrata equipamento da Levtop.</figcaption></figure>
 <ul class="tech-l">${equipment.map((e) => `<li><div><h2 class="d3">${e.name}</h2><p class="s">${e.spec}</p></div><p>${e.text}</p><p class="m"><span class="vh">Mede: </span>${e.measures}</p></li>`).join('')}</ul></section>
 ${lab(A, { title: 'O que os dados<br>permitem ver.' })}
 <section class="flow wrap" aria-labelledby="fl-t"><h2 class="d2" id="fl-t">Do ponto ao produto.</h2><ol class="rows"><li><h3>Apoio</h3><p>Implantação de pontos com coordenadas conhecidas, que amarram todas as medições seguintes.</p></li><li><h3>Coleta</h3><p>Medição em campo com o instrumento adequado: GNSS, estação total, drone, ecobatímetro ou nível.</p></li><li><h3>Processamento</h3><p>Ajuste das observações, geração de nuvens de pontos, malhas e modelos digitais.</p></li><li><h3>Representação</h3><p>Plantas, perfis, seções, mapas, volumes e relatórios para uso em projeto e obra.</p></li></ol></section>
