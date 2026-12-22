@@ -1,0 +1,3 @@
+# GlassHouse V2.1 — brand refinement
+
+Conceptual identity for commercial design preview only; not official or approved rebranding. Original mark remains inaccessible. Symbol uses layered glass planes and optical overlap; vector logo and favicon preserved. Wordmark uses Arial fallback with differential weights and letter spacing; standalone SVG uses live text, not outlined typography. Header and footer updated. V2 preserved separately. No changes to other website sections. Deployment dpl_CJcMezNb3vi6LyUDEcTZkym7zzkf. Visual QA on desktop/mobile and brand approval still required.
