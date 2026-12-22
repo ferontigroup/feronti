@@ -1,4 +1,4 @@
-# GlassHouse concept by Feronti (https://glasshouse.feronti.com.br), release GLASSHOUSE-V2.2. Not published yet: see preview.htaccess.
+# GlassHouse concept by Feronti (https://glasshouse.feronti.com.br), release GLASSHOUSE-V2.2.
 # This folder lives inside feronti.com.br/public_html, whose own .htaccess hands requests to the
 # Feronti Node.js app (Passenger). It is switched off here only, so this folder is served as static files.
 PassengerEnabled off
