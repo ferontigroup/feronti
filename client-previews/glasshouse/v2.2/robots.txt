@@ -1,0 +1,5 @@
+# Commercial demo, intentionally not indexed.
+# Crawling stays allowed so that search engines can read the noindex directive
+# (meta robots and X-Robots-Tag header).
+User-agent: *
+Allow: /
