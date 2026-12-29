@@ -5,7 +5,7 @@ const ler = f => fs.existsSync(f) ? fs.readFileSync(f) : null;
 const FONTE = put('saira.woff2', fs.readFileSync('node_modules/@fontsource-variable/saira/files/saira-latin-wdth-normal.woff2'));
 const poster = ler('masters/poster.webp'), og = ler('masters/og.jpg'), logo = ler('masters/logo.png');
 const V = { FONTE };
-V.POSTER = poster ? put('poster.webp', poster) : ''; V.OG = og ? put('og.jpg', og) : '';
+V.POSTER = poster ? put('poster.webp', poster) : ''; V.OG = og ? (process.env.BASE || "https://feronti-set-inspection-concept.vercel.app/") + put("og.jpg", og) : "";
 V.ICONE = put('icone.svg', ler('masters/icone.svg'));
 V.LOGO = logo ? `<img src="${put('logo.png', logo)}" alt="Set Inspection">` : '<b>Set Inspection</b>';
 // mapa: coordenadas reais, projeção equirretangular simples
