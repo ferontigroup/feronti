@@ -114,7 +114,7 @@ footer{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 40px;justify-content
 #cotas .niv line{stroke:#7fd0f5}#cotas .niv text{fill:#d3f0fd;stroke:none;text-anchor:start}
 
 .sem3d #palco{display:none}.sem3d body,body.sem3d{background:var(--papel) url("{{POSTER}}") center/cover fixed no-repeat}
-.sem3d .escura{color:inherit}.sem3d .etapa{min-height:60vh}.sem3d .girar{display:none}.sem3d .equip,.sem3d .hero,.sem3d .obra{height:auto}
+.sem3d .escura{color:inherit}.sem3d .etapa{min-height:60vh}.sem3d .girar{display:none}.sem3d .equip,.sem3d .obra{height:auto}.sem3d .hero{height:100vh;padding-bottom:40px}.sem3d .dica{display:none}
 
 @media (max-width:1060px){
   .abre{display:block;order:3;font:560 1rem Saira,sans-serif;background:none;border:1px solid currentColor;border-radius:3px;color:inherit;min-height:46px;padding:0 16px}
