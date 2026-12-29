@@ -86,8 +86,8 @@ export function criarCena(canvas, papel) {
         vec4 x=texture2D(tR,uv);
         float veu=mix(1.,.03+.97*smoothstep(.26,.5,uv.x),uVeu.x)*mix(1.,.015+.985*smoothstep(.4,.6,uv.y),uVeu.y)*mix(1.,.03+.97*smoothstep(.05,.13,1.-uv.y),max(uVeu.x,uVeu.y)); x*=veu;
         float dens=1.-exp(-max(x.r,0.)*1.65*uExp);
-        vec3 base=mix(vec3(.018,.062,.088),vec3(.03,.1,.135),uv.y);
-        vec3 f=mix(base,vec3(.36,.6,.68),smoothstep(0.,.55,dens)); f=mix(f,vec3(.93,.99,.98),smoothstep(.45,.98,dens));
+        vec3 base=mix(vec3(.012,.07,.125),vec3(.02,.115,.195),uv.y);
+        vec3 f=mix(base,vec3(.27,.57,.76),smoothstep(0.,.55,dens)); f=mix(f,vec3(.93,.98,1.),smoothstep(.45,.98,dens));
         float ag=1.-exp(-x.g*1.1); f=mix(f,f*vec3(.35,.72,.95)+vec3(.0,.13,.24),ag);
         float g=h(floor(px/uEsc)+floor(uT*9.)*7.13)-.5; f+=g*.05;
         f+=.12*smoothstep(-1.6*uEsc,-.2,sd);

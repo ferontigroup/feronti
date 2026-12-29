@@ -156,10 +156,10 @@ export function lingas() {
   const a = new Peca();
   for (const x of [-1.45, 1.45]) {
     a.toro(VASO.r + 0.05, 0.035, 'gas', 0.08, { p: [x, 0, 0], r: [0, P / 2, 0] });
-    const g = new T.Vector3(0, 3.6, 0).sub(new T.Vector3(x, VASO.r, 0));
-    a.cil(0.03, g.length(), 'escuro', 0.16, { p: [x / 2, (3.6 + VASO.r) / 2, 0], r: [0, 0, -Math.atan2(g.x, g.y)] }, 10);
+    const g = new T.Vector3(0, 3, 0).sub(new T.Vector3(x, VASO.r, 0));
+    a.cil(0.03, g.length(), 'escuro', 0.16, { p: [x / 2, (3 + VASO.r) / 2, 0], r: [0, 0, -Math.atan2(g.x, g.y)] }, 10);
   }
-  a.toro(0.16, 0.05, 'gas', 0.2, { p: [0, 3.74, 0] }, 30).cil(0.035, 6, 'escuro', 0.2, { p: [0, 6.85, 0] }, 10);
+  a.toro(0.16, 0.05, 'gas', 0.2, { p: [0, 3.14, 0] }, 30).cil(0.035, 6, 'escuro', 0.2, { p: [0, 6.25, 0] }, 10);
   return a.fim();
 }
 

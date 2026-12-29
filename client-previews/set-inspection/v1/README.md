@@ -14,5 +14,6 @@ Serviços, equipamentos, normas, contatos e política vêm das páginas pública
 - "Nunca tivemos lesões ou incidentes": afirmação do site atual, não usada.
 - NBR 14842 citada para soldadores no site atual: não usada, confirmar o escopo da norma.
 - Página de compliance atual menciona "Dakron", aparente sobra de outro documento.
+- Certificações ISO 9001, 14001 e 45001 (DSG): constam do selo no site atual, validade não conferida.
 - Escritórios em São Paulo e no Rio de Janeiro, e entidades de referência.
 - Versões em inglês e espanhol existem no site atual e não fazem parte desta demonstração.
