@@ -1,0 +1,26 @@
+import { build } from 'esbuild'; import fs from 'node:fs'; import path from 'node:path'; import { createHash } from 'node:crypto';
+const S = 'src', O = 'site', A = O + '/assets'; fs.rmSync(A, { recursive: true, force: true }); fs.mkdirSync(A, { recursive: true });
+const put = (n, b) => { const h = createHash('sha256').update(b).digest('hex').slice(0, 8), e = path.extname(n), f = `assets/${path.basename(n, e)}.${h}${e}`; fs.writeFileSync(`${O}/${f}`, b); return f; };
+const ler = f => fs.existsSync(f) ? fs.readFileSync(f) : null;
+const FONTE = put('saira.woff2', fs.readFileSync('node_modules/@fontsource-variable/saira/files/saira-latin-wdth-normal.woff2'));
+const poster = ler('masters/poster.webp'), og = ler('masters/og.jpg'), logo = ler('masters/logo.png');
+const V = { FONTE };
+V.POSTER = poster ? put('poster.webp', poster) : ''; V.OG = og ? put('og.jpg', og) : '';
+V.ICONE = put('icone.svg', ler('masters/icone.svg'));
+V.LOGO = logo ? `<img src="${put('logo.png', logo)}" alt="Set Inspection">` : '<b>Set Inspection</b>';
+// mapa: coordenadas reais, projeção equirretangular simples
+const px = (lo, la) => [((lo + 47.1) * 166).toFixed(1), ((-22.35 - la) * 166 * 1.08).toFixed(1)];
+const via = [[-46.63, -23.55], [-46.33, -23.39], [-45.89, -23.2], [-45.55, -23.02], [-45.19, -22.81], [-44.96, -22.58], [-44.45, -22.47], [-44.1, -22.52], [-43.7, -22.7], [-43.2, -22.9]];
+const costa = [[-46.95, -24.3], [-46.35, -24.0], [-45.85, -23.78], [-45.42, -23.8], [-45.08, -23.45], [-44.68, -23.32], [-44.55, -23.06], [-44.2, -23.0], [-43.9, -22.95], [-43.55, -23.06], [-43.18, -23.0], [-42.7, -22.97]];
+const curva = l => { const q = l.map(p => px(...p).map(Number)); let d = 'M' + q[0].join(' '); for (let i = 0; i < q.length - 1; i++) { const a = q[i - 1] || q[i], b = q[i], c = q[i + 1], e = q[i + 2] || c; d += `C${[b[0] + (c[0] - a[0]) / 6, b[1] + (c[1] - a[1]) / 6, c[0] - (e[0] - b[0]) / 6, c[1] - (e[1] - b[1]) / 6, c[0], c[1]].map(v => v.toFixed(1)).join(' ')}`; } return d; };
+V.VIA = curva(via); V.COSTA = curva(costa);
+const c = (n, lo, la, dx, dy, sede, anc = 'start') => { const [x, y] = px(lo, la).map(Number); return `<circle cx="${x}" cy="${y}" r="${sede ? 9 : 6}"${sede ? ' class="p-sede"' : ''}/><text x="${x + dx}" y="${y + dy}" text-anchor="${anc}"${sede ? ' class="sede"' : ''}>${n}</text>`; };
+V.CIDADES = c('São Paulo', -46.63, -23.55, 14, 12, 0) + c('Guaratinguetá', -45.19, -22.81, -16, -46, 1, 'end') + c('Rio de Janeiro', -43.2, -22.9, 0, 24, 0, 'middle');
+const sub = (t, css) => t.replace(/\{\{(\w+)\}\}/g, (_, k) => css ? V[k].replace('assets/', '') : V[k]);
+const min = await build({ stdin: { contents: sub(fs.readFileSync(S + '/site.css', 'utf8'), true), loader: 'css' }, minify: true, write: false, bundle: false });
+V.CSS = put('site.css', Buffer.from(min.outputFiles[0].contents));
+const js = await build({ entryPoints: [S + '/app.js'], bundle: true, minify: true, format: 'esm', target: 'es2021', write: false, legalComments: 'none' });
+V.JS = put('app.js', Buffer.from(js.outputFiles[0].contents));
+fs.writeFileSync(O + '/index.html', sub(fs.readFileSync(S + '/index.html', 'utf8')));
+fs.writeFileSync(O + '/robots.txt', 'User-agent: *\nAllow: /\n'); fs.writeFileSync(O + '/versao.txt', 'SET-INSPECTION-V1\n');
+console.log(fs.readdirSync(A).map(f => f + ' ' + (fs.statSync(A + '/' + f).size / 1024 | 0) + 'k').join('\n'));
