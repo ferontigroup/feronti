@@ -1,0 +1,752 @@
+[
+ {
+  "w": 320,
+  "checks": {
+   "status200": true,
+   "sem_overflow": true,
+   "um_h1": true,
+   "imagem": true,
+   "ancoras": true,
+   "meta_robots": true,
+   "aviso_demo": true,
+   "skip_link": true,
+   "menu_abre": true,
+   "menu_esc": true,
+   "menu_link": true,
+   "esquema": true,
+   "servicos": true,
+   "form_valida": true,
+   "form_resumo": true,
+   "form_sem_envio": true,
+   "sem_armazenamento": true,
+   "faq": true,
+   "sem_erros_js": true,
+   "sem_404": true,
+   "sem_terceiros": true
+  },
+  "errs": [],
+  "bad": [],
+  "ext": [],
+  "requisicoes": [
+   "GET https://setinspection2.feronti.com.br/",
+   "GET https://setinspection2.feronti.com.br/hero.webp"
+  ],
+  "axe": {
+   "passes": 47,
+   "violations": [
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "tags": [
+      "wcag21a",
+      "wcag253"
+     ],
+     "help": "Elements must have their visible text as part of their accessible name",
+     "nodes": [
+      "a[aria-label=\"Set Inspection, início\"] | Text inside the element is not included in the accessible name",
+      "a[aria-label=\"Voltar ao início\"] | Text inside the element is not included in the accessible name"
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "tags": [
+      "best-practice"
+     ],
+     "help": "All page content should be contained by landmarks",
+     "nodes": [
+      ".notice | Some page content is not contained by landmarks"
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "aria-prohibited-attr",
+     "nodes": [
+      ".diagram-controls | "
+     ]
+    },
+    {
+     "id": "color-contrast",
+     "nodes": [
+      "#menu > span[aria-hidden=\"true\"] | Element content contains only non-text characters",
+      ".hero-inner > .eyebrow | Element's background color could not be determined due to a pseudo element",
+      "#hero-heading | Element's background color could not be determined due to a pseudo element",
+      "em | Element's background color could not be determined due to a pseudo element",
+      ".hero-inner > p | Element's background color could not be determined due to a pseudo element",
+      ".btn[href$=\"#solucoes\"] | Element's background color could not be determined due to a pseudo element",
+      ".outline | Element's background color could not be determined due to a pseudo element",
+      ".outline > .arrow[aria-hidden=\"true\"] | Element content contains only non-text characters",
+      ".hero-note | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > .eyebrow | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > h2 | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".diagram-head > span:nth-child(1) | Element's background color could not be determined due to a pseudo element",
+      ".diagram-head > span:nth-child(2) | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"222\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"38\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"420\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"174\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"116\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"421\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"solda\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"superficie\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"conexao\"] | Element's background color could not be determined due to a pseudo element",
+      "#diagram-desc | Element's background color could not be determined due to a pseudo element"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "w": 360,
+  "checks": {
+   "status200": true,
+   "sem_overflow": true,
+   "um_h1": true,
+   "imagem": true,
+   "ancoras": true,
+   "meta_robots": true,
+   "aviso_demo": true,
+   "skip_link": true,
+   "menu_abre": true,
+   "menu_esc": true,
+   "menu_link": true,
+   "esquema": true,
+   "servicos": true,
+   "form_valida": true,
+   "form_resumo": true,
+   "form_sem_envio": true,
+   "sem_armazenamento": true,
+   "faq": true,
+   "sem_erros_js": true,
+   "sem_404": true,
+   "sem_terceiros": true
+  },
+  "errs": [],
+  "bad": [],
+  "ext": [],
+  "requisicoes": [
+   "GET https://setinspection2.feronti.com.br/",
+   "GET https://setinspection2.feronti.com.br/hero.webp"
+  ],
+  "axe": {
+   "passes": 47,
+   "violations": [
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "tags": [
+      "wcag21a",
+      "wcag253"
+     ],
+     "help": "Elements must have their visible text as part of their accessible name",
+     "nodes": [
+      "a[aria-label=\"Set Inspection, início\"] | Text inside the element is not included in the accessible name",
+      "a[aria-label=\"Voltar ao início\"] | Text inside the element is not included in the accessible name"
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "tags": [
+      "best-practice"
+     ],
+     "help": "All page content should be contained by landmarks",
+     "nodes": [
+      ".notice | Some page content is not contained by landmarks"
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "aria-prohibited-attr",
+     "nodes": [
+      ".diagram-controls | "
+     ]
+    },
+    {
+     "id": "color-contrast",
+     "nodes": [
+      "#menu > span[aria-hidden=\"true\"] | Element content contains only non-text characters",
+      ".hero-inner > .eyebrow | Element's background color could not be determined due to a pseudo element",
+      "#hero-heading | Element's background color could not be determined due to a pseudo element",
+      "em | Element's background color could not be determined due to a pseudo element",
+      ".hero-inner > p | Element's background color could not be determined due to a pseudo element",
+      ".btn[href$=\"#solucoes\"] | Element's background color could not be determined due to a pseudo element",
+      ".outline | Element's background color could not be determined due to a pseudo element",
+      ".outline > .arrow[aria-hidden=\"true\"] | Element content contains only non-text characters",
+      ".hero-note | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > .eyebrow | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > h2 | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".diagram-head > span:nth-child(1) | Element's background color could not be determined due to a pseudo element",
+      ".diagram-head > span:nth-child(2) | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"222\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"38\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"420\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"174\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"116\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"421\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"solda\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"superficie\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"conexao\"] | Element's background color could not be determined due to a pseudo element",
+      "#diagram-desc | Element's background color could not be determined due to a pseudo element"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "w": 390,
+  "checks": {
+   "status200": true,
+   "sem_overflow": true,
+   "um_h1": true,
+   "imagem": true,
+   "ancoras": true,
+   "meta_robots": true,
+   "aviso_demo": true,
+   "skip_link": true,
+   "menu_abre": true,
+   "menu_esc": true,
+   "menu_link": true,
+   "esquema": true,
+   "servicos": true,
+   "form_valida": true,
+   "form_resumo": true,
+   "form_sem_envio": true,
+   "sem_armazenamento": true,
+   "faq": true,
+   "sem_erros_js": true,
+   "sem_404": true,
+   "sem_terceiros": true
+  },
+  "errs": [],
+  "bad": [],
+  "ext": [],
+  "requisicoes": [
+   "GET https://setinspection2.feronti.com.br/",
+   "GET https://setinspection2.feronti.com.br/hero.webp"
+  ],
+  "axe": {
+   "passes": 47,
+   "violations": [
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "tags": [
+      "wcag21a",
+      "wcag253"
+     ],
+     "help": "Elements must have their visible text as part of their accessible name",
+     "nodes": [
+      "a[aria-label=\"Set Inspection, início\"] | Text inside the element is not included in the accessible name",
+      "a[aria-label=\"Voltar ao início\"] | Text inside the element is not included in the accessible name"
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "tags": [
+      "best-practice"
+     ],
+     "help": "All page content should be contained by landmarks",
+     "nodes": [
+      ".notice | Some page content is not contained by landmarks"
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "aria-prohibited-attr",
+     "nodes": [
+      ".diagram-controls | "
+     ]
+    },
+    {
+     "id": "color-contrast",
+     "nodes": [
+      "#menu > span[aria-hidden=\"true\"] | Element content contains only non-text characters",
+      ".hero-inner > .eyebrow | Element's background color could not be determined due to a pseudo element",
+      "#hero-heading | Element's background color could not be determined due to a pseudo element",
+      "em | Element's background color could not be determined due to a pseudo element",
+      ".hero-inner > p | Element's background color could not be determined due to a pseudo element",
+      ".btn[href$=\"#solucoes\"] | Element's background color could not be determined due to a pseudo element",
+      ".outline | Element's background color could not be determined due to a pseudo element",
+      ".outline > .arrow[aria-hidden=\"true\"] | Element content contains only non-text characters",
+      ".hero-note | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > .eyebrow | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > h2 | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".diagram-head > span:nth-child(1) | Element's background color could not be determined due to a pseudo element",
+      ".diagram-head > span:nth-child(2) | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"222\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"38\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"420\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"174\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"116\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"421\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"solda\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"superficie\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"conexao\"] | Element's background color could not be determined due to a pseudo element",
+      "#diagram-desc | Element's background color could not be determined due to a pseudo element"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "w": 768,
+  "checks": {
+   "status200": true,
+   "sem_overflow": true,
+   "um_h1": true,
+   "imagem": true,
+   "ancoras": true,
+   "meta_robots": true,
+   "aviso_demo": true,
+   "skip_link": true,
+   "menu_abre": true,
+   "menu_esc": true,
+   "menu_link": true,
+   "esquema": true,
+   "servicos": true,
+   "form_valida": true,
+   "form_resumo": true,
+   "form_sem_envio": true,
+   "sem_armazenamento": true,
+   "faq": true,
+   "sem_erros_js": true,
+   "sem_404": true,
+   "sem_terceiros": true
+  },
+  "errs": [],
+  "bad": [],
+  "ext": [],
+  "requisicoes": [
+   "GET https://setinspection2.feronti.com.br/",
+   "GET https://setinspection2.feronti.com.br/hero.webp"
+  ],
+  "axe": {
+   "passes": 47,
+   "violations": [
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "tags": [
+      "wcag21a",
+      "wcag253"
+     ],
+     "help": "Elements must have their visible text as part of their accessible name",
+     "nodes": [
+      "a[aria-label=\"Set Inspection, início\"] | Text inside the element is not included in the accessible name",
+      "a[aria-label=\"Voltar ao início\"] | Text inside the element is not included in the accessible name"
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "tags": [
+      "best-practice"
+     ],
+     "help": "All page content should be contained by landmarks",
+     "nodes": [
+      ".notice | Some page content is not contained by landmarks"
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "aria-prohibited-attr",
+     "nodes": [
+      ".diagram-controls | "
+     ]
+    },
+    {
+     "id": "color-contrast",
+     "nodes": [
+      "#menu > span[aria-hidden=\"true\"] | Element content contains only non-text characters",
+      ".hero-inner > .eyebrow | Element's background color could not be determined due to a pseudo element",
+      "#hero-heading | Element's background color could not be determined due to a pseudo element",
+      "em | Element's background color could not be determined due to a pseudo element",
+      ".hero-inner > p | Element's background color could not be determined due to a pseudo element",
+      ".btn[href$=\"#solucoes\"] | Element's background color could not be determined due to a pseudo element",
+      ".outline | Element's background color could not be determined due to a pseudo element",
+      ".outline > .arrow[aria-hidden=\"true\"] | Element content contains only non-text characters",
+      ".hero-note | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > .eyebrow | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > h2 | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".diagram-head > span:nth-child(1) | Element's background color could not be determined due to a pseudo element",
+      ".diagram-head > span:nth-child(2) | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"222\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"38\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"420\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"174\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"116\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"421\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"solda\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"superficie\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"conexao\"] | Element's background color could not be determined due to a pseudo element",
+      "#diagram-desc | Element's background color could not be determined due to a pseudo element"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "w": 1024,
+  "checks": {
+   "status200": true,
+   "sem_overflow": true,
+   "um_h1": true,
+   "imagem": true,
+   "ancoras": true,
+   "meta_robots": true,
+   "aviso_demo": true,
+   "skip_link": true,
+   "nav_links": true,
+   "esquema": true,
+   "servicos": true,
+   "form_valida": true,
+   "form_resumo": true,
+   "form_sem_envio": true,
+   "sem_armazenamento": true,
+   "faq": true,
+   "sem_erros_js": true,
+   "sem_404": true,
+   "sem_terceiros": true
+  },
+  "errs": [],
+  "bad": [],
+  "ext": [],
+  "requisicoes": [
+   "GET https://setinspection2.feronti.com.br/",
+   "GET https://setinspection2.feronti.com.br/hero.webp"
+  ],
+  "axe": {
+   "passes": 47,
+   "violations": [
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "tags": [
+      "wcag21a",
+      "wcag253"
+     ],
+     "help": "Elements must have their visible text as part of their accessible name",
+     "nodes": [
+      "a[aria-label=\"Set Inspection, início\"] | Text inside the element is not included in the accessible name",
+      "a[aria-label=\"Voltar ao início\"] | Text inside the element is not included in the accessible name"
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "tags": [
+      "best-practice"
+     ],
+     "help": "All page content should be contained by landmarks",
+     "nodes": [
+      ".notice | Some page content is not contained by landmarks"
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "aria-prohibited-attr",
+     "nodes": [
+      ".diagram-controls | "
+     ]
+    },
+    {
+     "id": "color-contrast",
+     "nodes": [
+      ".hero-mark | Element's background color could not be determined due to a pseudo element",
+      ".hero-inner > .eyebrow | Element's background color could not be determined due to a pseudo element",
+      "#hero-heading | Element's background color could not be determined due to a pseudo element",
+      "em | Element's background color could not be determined due to a pseudo element",
+      ".hero-inner > p | Element's background color could not be determined due to a pseudo element",
+      ".btn[href$=\"#solucoes\"] | Element's background color could not be determined due to a pseudo element",
+      ".outline | Element's background color could not be determined due to a pseudo element",
+      ".outline > .arrow[aria-hidden=\"true\"] | Element content contains only non-text characters",
+      ".hero-note | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > .eyebrow | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > h2 | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".diagram-head > span:nth-child(1) | Element's background color could not be determined due to a pseudo element",
+      ".diagram-head > span:nth-child(2) | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"222\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"38\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"420\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"174\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"116\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"421\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"solda\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"superficie\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"conexao\"] | Element's background color could not be determined due to a pseudo element",
+      "#diagram-desc | Element's background color could not be determined due to a pseudo element"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "w": 1440,
+  "checks": {
+   "status200": true,
+   "sem_overflow": true,
+   "um_h1": true,
+   "imagem": true,
+   "ancoras": true,
+   "meta_robots": true,
+   "aviso_demo": true,
+   "skip_link": true,
+   "nav_links": true,
+   "esquema": true,
+   "servicos": true,
+   "form_valida": true,
+   "form_resumo": true,
+   "form_sem_envio": true,
+   "sem_armazenamento": true,
+   "faq": true,
+   "sem_erros_js": true,
+   "sem_404": true,
+   "sem_terceiros": true
+  },
+  "errs": [],
+  "bad": [],
+  "ext": [],
+  "requisicoes": [
+   "GET https://setinspection2.feronti.com.br/",
+   "GET https://setinspection2.feronti.com.br/hero.webp"
+  ],
+  "axe": {
+   "passes": 47,
+   "violations": [
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "tags": [
+      "wcag21a",
+      "wcag253"
+     ],
+     "help": "Elements must have their visible text as part of their accessible name",
+     "nodes": [
+      "a[aria-label=\"Set Inspection, início\"] | Text inside the element is not included in the accessible name",
+      "a[aria-label=\"Voltar ao início\"] | Text inside the element is not included in the accessible name"
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "tags": [
+      "best-practice"
+     ],
+     "help": "All page content should be contained by landmarks",
+     "nodes": [
+      ".notice | Some page content is not contained by landmarks"
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "aria-prohibited-attr",
+     "nodes": [
+      ".diagram-controls | "
+     ]
+    },
+    {
+     "id": "color-contrast",
+     "nodes": [
+      ".hero-mark | Element's background color could not be determined due to a pseudo element",
+      ".hero-inner > .eyebrow | Element's background color could not be determined due to a pseudo element",
+      "#hero-heading | Element's background color could not be determined due to a pseudo element",
+      "em | Element's background color could not be determined due to a pseudo element",
+      ".hero-inner > p | Element's background color could not be determined due to a pseudo element",
+      ".btn[href$=\"#solucoes\"] | Element's background color could not be determined due to a pseudo element",
+      ".outline | Element's background color could not be determined due to a pseudo element",
+      ".outline > .arrow[aria-hidden=\"true\"] | Element content contains only non-text characters",
+      ".hero-note | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > .eyebrow | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > h2 | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".diagram-head > span:nth-child(1) | Element's background color could not be determined due to a pseudo element",
+      ".diagram-head > span:nth-child(2) | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"222\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"38\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"420\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"174\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"116\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"421\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"solda\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"superficie\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"conexao\"] | Element's background color could not be determined due to a pseudo element",
+      "#diagram-desc | Element's background color could not be determined due to a pseudo element"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "w": 1920,
+  "checks": {
+   "status200": true,
+   "sem_overflow": true,
+   "um_h1": true,
+   "imagem": true,
+   "ancoras": true,
+   "meta_robots": true,
+   "aviso_demo": true,
+   "skip_link": true,
+   "nav_links": true,
+   "esquema": true,
+   "servicos": true,
+   "form_valida": true,
+   "form_resumo": true,
+   "form_sem_envio": true,
+   "sem_armazenamento": true,
+   "faq": true,
+   "sem_erros_js": true,
+   "sem_404": true,
+   "sem_terceiros": true
+  },
+  "errs": [],
+  "bad": [],
+  "ext": [],
+  "requisicoes": [
+   "GET https://setinspection2.feronti.com.br/",
+   "GET https://setinspection2.feronti.com.br/hero.webp"
+  ],
+  "axe": {
+   "passes": 47,
+   "violations": [
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "tags": [
+      "wcag21a",
+      "wcag253"
+     ],
+     "help": "Elements must have their visible text as part of their accessible name",
+     "nodes": [
+      "a[aria-label=\"Set Inspection, início\"] | Text inside the element is not included in the accessible name",
+      "a[aria-label=\"Voltar ao início\"] | Text inside the element is not included in the accessible name"
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "tags": [
+      "best-practice"
+     ],
+     "help": "All page content should be contained by landmarks",
+     "nodes": [
+      ".notice | Some page content is not contained by landmarks"
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "aria-prohibited-attr",
+     "nodes": [
+      ".diagram-controls | "
+     ]
+    },
+    {
+     "id": "color-contrast",
+     "nodes": [
+      ".hero-mark | Element's background color could not be determined due to a pseudo element",
+      ".hero-inner > .eyebrow | Element's background color could not be determined due to a pseudo element",
+      "#hero-heading | Element's background color could not be determined due to a pseudo element",
+      "em | Element's background color could not be determined due to a pseudo element",
+      ".hero-inner > p | Element's background color could not be determined due to a pseudo element",
+      ".btn[href$=\"#solucoes\"] | Element's background color could not be determined due to a pseudo element",
+      ".outline | Element's background color could not be determined due to a pseudo element",
+      ".outline > .arrow[aria-hidden=\"true\"] | Element content contains only non-text characters",
+      ".hero-note | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > .eyebrow | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > h2 | Element's background color could not be determined due to a pseudo element",
+      ".tech-copy > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(1) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(2) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > .index | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > div > b | Element's background color could not be determined due to a pseudo element",
+      ".step:nth-child(3) > div > p | Element's background color could not be determined due to a pseudo element",
+      ".diagram-head > span:nth-child(1) | Element's background color could not be determined due to a pseudo element",
+      ".diagram-head > span:nth-child(2) | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"222\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"38\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"420\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"174\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"116\"] | Element's background color could not be determined due to a pseudo element",
+      "text[x=\"421\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"solda\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"superficie\"] | Element's background color could not be determined due to a pseudo element",
+      "button[data-zone=\"conexao\"] | Element's background color could not be determined due to a pseudo element",
+      "#diagram-desc | Element's background color could not be determined due to a pseudo element"
+     ]
+    }
+   ]
+  }
+ }
+]

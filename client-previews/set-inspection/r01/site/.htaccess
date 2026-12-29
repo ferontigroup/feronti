@@ -1,0 +1,53 @@
+# Set Inspection R01, demonstração conceitual Feronti (https://setinspection2.feronti.com.br), SET-DEPLOY-001.
+# A pasta fica dentro de feronti.com.br/public_html, cujo .htaccess entrega as requisições ao
+# aplicativo Node.js da Feronti (Passenger). Ele é desligado somente aqui.
+PassengerEnabled off
+
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+ErrorDocument 404 "Página não encontrada."
+
+RewriteEngine On
+RewriteBase /
+
+# Validação do certificado sempre liberada.
+RewriteRule ^\.well-known/ - [L]
+
+# Somente o endereço oficial da demonstração, sempre em HTTPS.
+RewriteCond %{HTTP_HOST} !^setinspection2\.feronti\.com\.br$ [NC]
+RewriteRule ^(.*)$ https://setinspection2.feronti.com.br/$1 [R=301,L]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^(.*)$ https://setinspection2.feronti.com.br/$1 [R=301,L]
+
+# A R01 não tem favicon: resposta vazia evita erro 404 sem acrescentar imagem ao projeto.
+RewriteRule ^favicon\.ico$ - [R=204,L]
+
+# Arquivos ocultos e página provisória da hospedagem.
+RewriteRule ^default\.php$ - [R=404,L]
+RewriteRule (^|/)\. - [R=404,L]
+
+<IfModule mod_headers.c>
+  Header always set X-Robots-Tag "noindex, nofollow, noarchive"
+  Header always set Content-Security-Policy "default-src 'none'; script-src 'sha256-/g5S7FeA4RmJPKLlwZsTVVXA3o624QfuWfUkPlIZ0/c='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'; upgrade-insecure-requests"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "DENY"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+  Header always set Strict-Transport-Security "max-age=31536000"
+  <FilesMatch "\.(html|txt)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "\.webp$">
+    Header set Cache-Control "public, max-age=86400"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType image/webp .webp
+  AddCharset utf-8 .html .txt
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain
+</IfModule>

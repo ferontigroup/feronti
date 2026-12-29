@@ -1,0 +1,39 @@
+390 .hero .eyebrow min 10.22 exige 4.5 pixels abaixo 0.0% OK
+390 .hero h1 min 17.64 exige 3 pixels abaixo 0.0% OK
+390 .hero h1 em min 10.22 exige 3 pixels abaixo 0.0% OK
+390 .hero-inner p min 13.88 exige 4.5 pixels abaixo 0.0% OK
+390 .btn.outline min 17.64 exige 4.5 pixels abaixo 0.0% OK
+390 .hero-note min 14.04 exige 4.5 pixels abaixo 0.0% OK
+390 .technical .eyebrow min 9.68 exige 4.5 pixels abaixo 0.0% OK
+390 .tech-copy h2 min 15.43 exige 3 pixels abaixo 0.0% OK
+390 .tech-copy>p min 10.07 exige 4.5 pixels abaixo 0.0% OK
+390 .step .index min 10.22 exige 4.5 pixels abaixo 0.0% OK
+390 .step b min 16.29 exige 4.5 pixels abaixo 0.0% OK
+390 .step p min 10.62 exige 4.5 pixels abaixo 0.0% OK
+390 .diagram-head span min 8.64 exige 4.5 pixels abaixo 0.0% OK
+390 .diagram-controls button min 7.54 exige 4.5 pixels abaixo 0.0% OK
+390 .diagram-label min 10.30 exige 4.5 pixels abaixo 0.0% OK
+390 foco: paradas 29 sem indicador ou cobertas []
+390 alvos <24px [["Soluções",53,20],["Empresa",52,20],["Contato",45,20],["Voltar ao topo ↑",358,17],["Fontes institucionais e contex",358,19],["",281,14],["",172,14],["",208,14],["",204,14]]
+390 espacamento de texto 1.4.12: overflow false cortados []
+1440 .hero .eyebrow min 11.18 exige 4.5 pixels abaixo 0.0% OK
+1440 .hero h1 min 10.80 exige 3 pixels abaixo 0.0% OK
+1440 .hero h1 em min 8.88 exige 3 pixels abaixo 0.0% OK
+1440 .hero-inner p min 13.70 exige 4.5 pixels abaixo 0.0% OK
+1440 .btn.outline min 17.91 exige 4.5 pixels abaixo 0.0% OK
+1440 .hero-note min 15.46 exige 4.5 pixels abaixo 0.0% OK
+1440 .hero-mark min 1.04 exige 4.5 pixels abaixo 55.2% ABAIXO
+1440 .technical .eyebrow min 9.68 exige 4.5 pixels abaixo 0.0% OK
+1440 .tech-copy h2 min 14.56 exige 3 pixels abaixo 0.0% OK
+1440 .tech-copy>p min 10.68 exige 4.5 pixels abaixo 0.0% OK
+1440 .step .index min 10.22 exige 4.5 pixels abaixo 0.0% OK
+1440 .step b min 16.29 exige 4.5 pixels abaixo 0.0% OK
+1440 .step p min 10.62 exige 4.5 pixels abaixo 0.0% OK
+1440 .diagram-head span min 8.64 exige 4.5 pixels abaixo 0.0% OK
+1440 .diagram-controls button min 7.54 exige 4.5 pixels abaixo 0.0% OK
+1440 .diagram-label min 10.30 exige 4.5 pixels abaixo 0.0% OK
+1440 foco: paradas 33 sem indicador ou cobertas []
+Ir ao conteúdo > SET INSPECTION > Soluções > Abordagem > A empresa > Qualidade > Solicitar proposta ↗ > Conhecer soluções ↗ > Planejar uma inspeção → > Consultar escopo ↗ > Consultar escopo ↗ > Consultar escopo ↗ > Consultar escopo ↗ > Consultar escopo ↗ > Consultar escopo ↗ > 01 · Solda > 02 · Superfície > 03 · Conexão > O que é inspeção de terceira p > O que é diligenciamento indust > Quais serviços podem ser solic > Como definir uma proposta técn > company > place > Selecione um serviço Inspeção  > message > Gerar resumo demonstrativo ↗ > SET INSPECTION > Soluções > Empresa > Contato > Voltar ao topo ↑ > Fontes institucionais e contex
+1440 alvos <24px [["Soluções",53,20],["Abordagem",67,20],["A empresa",62,20],["Qualidade",59,20],["Soluções",53,20],["Empresa",52,20],["Contato",45,20],["Fontes institucionais e contex",1320,19],["",281,14],["",172,14],["",208,14],["",204,14]]
+1440 espacamento de texto 1.4.12: overflow false cortados []
+sem JS: envio desabilitado true aviso true
