@@ -17,3 +17,10 @@ Serviços, equipamentos, normas, contatos e política vêm das páginas pública
 - Certificações ISO 9001, 14001 e 45001 (DSG): constam do selo no site atual, validade não conferida.
 - Escritórios em São Paulo e no Rio de Janeiro, e entidades de referência.
 - Versões em inglês e espanhol existem no site atual e não fazem parte desta demonstração.
+
+## Publicação
+- Endereço: https://setinspection.feronti.com.br/ (Hostinger, `public_html/clientes/setinspection` dentro de feronti.com.br), desde 29/12/2026. Prévia: https://feronti-set-inspection-concept.vercel.app/
+- Atualizar: `npm run build` e enviar só o conteúdo de `site/` para essa pasta, `assets/` primeiro e `index.html` por último. `vercel.json` não precisa subir. Nunca usar `hostinger up` em feronti.com.br, porque substitui o site da Feronti e as demos.
+- Na Vercel, sempre informar o diretório raiz `client-previews/set-inspection/v1/site` ao criar o deployment.
+- Tirar do ar: remover o subdomínio `setinspection` no hPanel. Não afeta os demais.
+- Depois de publicar o site principal da Feronti, conferir se `clientes/` continua respondendo.
