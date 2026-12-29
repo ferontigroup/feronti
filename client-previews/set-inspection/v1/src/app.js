@@ -148,12 +148,6 @@ if (C) {
     T0 = T0 === null || calmo ? alvoT : Math.abs(alvoT - T0) > 1.6 ? alvoT : T0 + (alvoT - T0) * (1 - Math.exp(-dt * 7));
     const t = T0;
 
-    // cabeçalho
-    let sob = null; for (const b of blocos) { const r = b.getBoundingClientRect(); if (r.top <= 36 && r.bottom > 36) sob = b; }
-    const escuroB = sob && (sob.classList.contains('contato') || sob.classList.contains('obra-lista'));
-    topo.style.background = sob && !raiz.classList.contains('aberto') ? getComputedStyle(sob).backgroundColor : '';
-    const filmeCheio = t > 1.62 && t < 3.42;
-    topo.classList.toggle('claro', !!escuroB || (!sob && filmeCheio));
     if (!palcoVisivel()) { svg.style.opacity = 0; return; }
     svg.style.opacity = 1;
 
